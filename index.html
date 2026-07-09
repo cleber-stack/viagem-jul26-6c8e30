@@ -181,6 +181,15 @@
     border: 1px solid color-mix(in srgb, var(--gold) 35%, transparent);
     border-radius: 999px; padding: 3px 11px; font-size: .76rem; font-weight: 700;
   }
+  .watch-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 4px; }
+  .watch-opt {
+    background: color-mix(in srgb, var(--gold) 7%, var(--surface));
+    border: 1px solid color-mix(in srgb, var(--gold) 28%, var(--line));
+    border-radius: 10px; padding: 11px 13px;
+  }
+  .wo-h { font-family: var(--font-display); font-weight: 700; font-size: .82rem; color: var(--gold); margin-bottom: 5px; }
+  .wo-b { font-size: .83rem; color: var(--ink-soft); line-height: 1.45; }
+  .wo-b b { color: var(--ink); font-weight: 650; }
 
   /* ---------- TIMELINE ---------- */
   .timeline { display: flex; flex-direction: column; gap: 12px; }
@@ -293,6 +302,7 @@
     .grid2, .tips { grid-template-columns: 1fr; }
     .final-banner { grid-template-columns: 1fr; }
     .final-banner .ball { font-size: 2.2rem; }
+    .watch-opts { grid-template-columns: 1fr; }
     .route { grid-template-columns: 1fr; gap: 14px; }
     .leg { height: 24px; width: 2px; justify-self: center; background: repeating-linear-gradient(180deg, var(--line) 0 6px, transparent 6px 12px); }
     .route-dates { flex-direction: column; gap: 2px; align-items: center; }
@@ -382,11 +392,21 @@
       <div class="ball">⚽</div>
       <div>
         <div class="k">Domingo, 19/07 — <b>a Final da Copa do Mundo</b> em Miami</div>
-        <p>Vocês estarão na cidade-sede no auge do clima de Copa: a disputa de 3º lugar é no dia 18 no Hard Rock. Melhor lugar para assistir em família: <b>Grails, no Wynwood</b> (eleito o melhor bar de futebol dos EUA). Chegar ~13:30 para garantir mesa.</p>
+        <p>Vocês estarão na cidade-sede no auge do clima de Copa (a disputa de 3º lugar é no dia 18, no Hard Rock). O jogo começa às <b>15h (horário de Miami)</b>. Duas formas de assistir:</p>
+        <div class="watch-opts">
+          <div class="watch-opt">
+            <div class="wo-h">🍺 Bar (ideal p/ família)</div>
+            <div class="wo-b"><b>Grails, no Wynwood</b> — eleito o melhor bar de futebol dos EUA. Chegar ~13:30 e <b>reservar mesa antes</b>.</div>
+          </div>
+          <div class="watch-opt">
+            <div class="wo-h">🎪 Watch parties grátis (sem ingresso)</div>
+            <div class="wo-b">5 locais oficiais transmitindo às 15h. O mais family-friendly: <b>North Beach Bandshell</b> (Miami Beach, ao ar livre). Também Amelia Earhart Park, Tropical Park, Palmetto Golf Course e NOMI Village.</div>
+          </div>
+        </div>
         <div class="meta">
           <span class="tag-gold">Kickoff 15:00 · horário de Miami</span>
-          <span class="tag-gold">Reservar mesa antes</span>
-          <span class="tag-gold">Fan Fest oficial já fechada</span>
+          <span class="tag-gold">Fan Fest oficial encerra 06/07</span>
+          <span class="tag-gold">Amerant Arena: esgotado</span>
         </div>
       </div>
     </div>
