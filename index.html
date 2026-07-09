@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Roteiro de férias em família — EUA, julho de 2026">
+<title>Férias em Família · EUA Julho 2026</title>
+<style>
+  :root {
+    /* neutrals — warm sand, picked not defaulted */
+    --bg: #FBF8F3;
+    --surface: #FFFFFF;
+    --surface-2: #F4EFE6;
+    --ink: #1B2A30;
+    --ink-soft: #5A666C;
+    --ink-faint: #8A928F;
+    --line: #E8E0D3;
+    --shadow: 0 1px 2px rgba(27,42,48,.04), 0 8px 24px rgba(27,42,48,.06);
+    --shadow-lg: 0 2px 8px rgba(27,42,48,.06), 0 20px 50px rgba(27,42,48,.10);
+
+    /* city coding + accents */
+    --teal: #0E9E99;
+    --coral: #E9573A;
+    --amber: #C67F16;
+    --sage: #5E9160;
+    --gold: #B8880F;
+    --gold-soft: #F6EBC6;
+
+    --miami: var(--coral);
+    --orlando: var(--teal);
+    --atlanta: var(--amber);
+    --road: var(--sage);
+
+    --font-display: ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", "Segoe UI", system-ui, sans-serif;
+    --font-body: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+    --maxw: 940px;
+    --r: 16px;
+    --r-sm: 10px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0D1A20;
+      --surface: #132832;
+      --surface-2: #10222B;
+      --ink: #EAF1F0;
+      --ink-soft: #A6B7B9;
+      --ink-faint: #6E8286;
+      --line: #244049;
+      --shadow: 0 1px 2px rgba(0,0,0,.25), 0 8px 24px rgba(0,0,0,.30);
+      --shadow-lg: 0 2px 8px rgba(0,0,0,.30), 0 20px 50px rgba(0,0,0,.45);
+      --teal: #2FC6C0;
+      --coral: #FF7E63;
+      --amber: #EBA23A;
+      --sage: #85BC84;
+      --gold: #F0C24A;
+      --gold-soft: #3A3110;
+    }
+  }
+  /* explicit toggle wins in both directions */
+  :root[data-theme="light"] {
+    --bg:#FBF8F3; --surface:#FFFFFF; --surface-2:#F4EFE6; --ink:#1B2A30;
+    --ink-soft:#5A666C; --ink-faint:#8A928F; --line:#E8E0D3;
+    --teal:#0E9E99; --coral:#E9573A; --amber:#C67F16; --sage:#5E9160; --gold:#B8880F; --gold-soft:#F6EBC6;
+    --shadow:0 1px 2px rgba(27,42,48,.04),0 8px 24px rgba(27,42,48,.06);
+    --shadow-lg:0 2px 8px rgba(27,42,48,.06),0 20px 50px rgba(27,42,48,.10);
+  }
+  :root[data-theme="dark"] {
+    --bg:#0D1A20; --surface:#132832; --surface-2:#10222B; --ink:#EAF1F0;
+    --ink-soft:#A6B7B9; --ink-faint:#6E8286; --line:#244049;
+    --teal:#2FC6C0; --coral:#FF7E63; --amber:#EBA23A; --sage:#85BC84; --gold:#F0C24A; --gold-soft:#3A3110;
+    --shadow:0 1px 2px rgba(0,0,0,.25),0 8px 24px rgba(0,0,0,.30);
+    --shadow-lg:0 2px 8px rgba(0,0,0,.30),0 20px 50px rgba(0,0,0,.45);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 700; text-wrap: balance; margin: 0; }
+
+  .eyebrow {
+    font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;
+    font-weight: 700; color: var(--ink-faint);
+  }
+  .tnum { font-variant-numeric: tabular-nums; }
+
+  /* ---------- HERO ---------- */
+  .hero { position: relative; overflow: hidden; padding: 56px 0 30px; }
+  .hero::before {
+    content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+    background:
+      radial-gradient(120% 80% at 88% -10%, color-mix(in srgb, var(--amber) 22%, transparent), transparent 60%),
+      radial-gradient(90% 70% at 6% 4%, color-mix(in srgb, var(--teal) 16%, transparent), transparent 55%);
+  }
+  .hero .wrap { position: relative; z-index: 1; }
+  .hero-eyebrow { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .hero-eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
+  h1.title {
+    font-size: clamp(2.35rem, 6vw, 4rem); line-height: 1.02; letter-spacing: -.02em;
+  }
+  h1.title .yr { color: var(--teal); }
+  .subtitle { margin-top: 14px; font-size: 1.06rem; color: var(--ink-soft); max-width: 60ch; }
+
+  .travelers { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+  .chip-person {
+    display: inline-flex; align-items: baseline; gap: 6px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+    padding: 6px 13px; font-size: .9rem; box-shadow: var(--shadow);
+  }
+  .chip-person b { font-family: var(--font-display); }
+  .chip-person .age { color: var(--ink-faint); font-size: .82rem; }
+
+  /* ---------- ROUTE RIBBON ---------- */
+  .ribbon {
+    margin-top: 30px; background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--r); padding: 22px 20px; box-shadow: var(--shadow-lg);
+  }
+  .route {
+    display: grid; grid-template-columns: auto 1fr auto 1fr auto; align-items: center; gap: 6px;
+  }
+  .stop { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 3px; min-width: 74px; }
+  .stop .code { font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; letter-spacing: .01em; }
+  .stop .city { font-size: .72rem; color: var(--ink-soft); }
+  .stop .pin { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-size: 1rem; color: #fff; }
+  .pin.m { background: var(--miami); } .pin.o { background: var(--orlando); } .pin.a { background: var(--atlanta); }
+  .leg { position: relative; height: 2px; background: repeating-linear-gradient(90deg, var(--line) 0 8px, transparent 8px 14px); }
+  .leg .lab {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%);
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px;
+    padding: 2px 9px; font-size: .68rem; color: var(--ink-soft); white-space: nowrap;
+  }
+  .route-dates { display: flex; justify-content: space-between; margin-top: 14px; font-size: .78rem; color: var(--ink-faint); }
+
+  /* ---------- SECTIONS ---------- */
+  section { padding: 34px 0; }
+  .sec-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 18px; flex-wrap: wrap; }
+  h2.sec-title { font-size: clamp(1.4rem, 3.4vw, 1.9rem); letter-spacing: -.01em; }
+  .sec-note { color: var(--ink-soft); font-size: .92rem; }
+
+  /* city overview cards */
+  .cities { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .city-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--r);
+    padding: 18px; box-shadow: var(--shadow); position: relative; overflow: hidden;
+  }
+  .city-card::before { content:""; position:absolute; top:0; left:0; right:0; height:4px; background: var(--c); }
+  .city-card .nights { font-family: var(--font-display); font-size: 2rem; font-weight: 700; line-height: 1; color: var(--c); }
+  .city-card .nights small { font-size: .8rem; color: var(--ink-faint); font-weight: 600; }
+  .city-card h3 { font-size: 1.15rem; margin-top: 6px; }
+  .city-card .when { font-size: .8rem; color: var(--ink-faint); margin-top: 2px; }
+  .city-card p { font-size: .88rem; color: var(--ink-soft); margin: 10px 0 0; }
+
+  /* ---------- FINAL HIGHLIGHT ---------- */
+  .final-banner {
+    background: linear-gradient(120deg, color-mix(in srgb, var(--gold) 14%, var(--surface)), var(--surface) 62%);
+    border: 1px solid color-mix(in srgb, var(--gold) 40%, var(--line));
+    border-radius: var(--r); padding: 22px 22px; box-shadow: var(--shadow-lg);
+    display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: center;
+  }
+  .final-banner .ball { font-size: 2.6rem; line-height: 1; filter: saturate(.9); }
+  .final-banner .k { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; letter-spacing:-.01em; }
+  .final-banner .k b { color: var(--gold); }
+  .final-banner p { margin: 6px 0 0; font-size: .9rem; color: var(--ink-soft); }
+  .final-banner .meta { display:flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .tag-gold {
+    background: var(--gold-soft); color: var(--gold);
+    border: 1px solid color-mix(in srgb, var(--gold) 35%, transparent);
+    border-radius: 999px; padding: 3px 11px; font-size: .76rem; font-weight: 700;
+  }
+
+  /* ---------- TIMELINE ---------- */
+  .timeline { display: flex; flex-direction: column; gap: 12px; }
+  .day {
+    background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--c, var(--line));
+    border-radius: var(--r-sm); padding: 15px 18px; box-shadow: var(--shadow);
+    display: grid; grid-template-columns: 92px 1fr; gap: 16px;
+  }
+  .day .datecol { display: flex; flex-direction: column; gap: 4px; }
+  .day .dow { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-faint); font-weight: 700; }
+  .day .dnum { font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; line-height: 1; }
+  .day .citytag {
+    align-self: flex-start; font-size: .66rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+    color: var(--c); background: color-mix(in srgb, var(--c) 12%, transparent);
+    border-radius: 6px; padding: 2px 7px;
+  }
+  .day h3 { font-size: 1.06rem; }
+  .day .body { font-size: .9rem; color: var(--ink-soft); margin-top: 4px; }
+  .day .body strong { color: var(--ink); font-weight: 650; }
+  .day.is-final {
+    border-color: color-mix(in srgb, var(--gold) 45%, var(--line));
+    border-left-color: var(--gold);
+    background: linear-gradient(100deg, var(--gold-soft), var(--surface) 55%);
+  }
+  .day.is-final .dnum, .day.is-final .citytag { color: var(--gold); }
+  .day.is-final .citytag { background: color-mix(in srgb, var(--gold) 16%, transparent); }
+
+  .note {
+    display: inline-block; margin-top: 8px; font-size: .8rem; color: var(--ink-soft);
+    background: var(--surface-2); border-radius: 8px; padding: 6px 10px; border: 1px dashed var(--line);
+  }
+
+  .stopbox {
+    margin-top: 11px; border-radius: 10px; padding: 11px 14px;
+    background: color-mix(in srgb, var(--sage) 9%, var(--surface));
+    border: 1px solid color-mix(in srgb, var(--sage) 32%, var(--line));
+  }
+  .stopbox-title { font-family: var(--font-display); font-weight: 700; font-size: .88rem; color: var(--sage); margin-bottom: 8px; }
+  .stopsteps { margin: 0; padding: 0; list-style: none; counter-reset: s; display: flex; flex-direction: column; gap: 6px; }
+  .stopsteps li { font-size: .85rem; color: var(--ink-soft); padding-left: 26px; position: relative; counter-increment: s; line-height: 1.4; }
+  .stopsteps li::before {
+    content: counter(s); position: absolute; left: 0; top: 1px; width: 18px; height: 18px; border-radius: 50%;
+    background: var(--sage); color: #fff; font-size: .68rem; font-weight: 700; display: grid; place-items: center; font-family: var(--font-display);
+  }
+  .stopsteps li strong { color: var(--ink); font-weight: 650; }
+
+  /* ---------- INFO CARDS GRID ---------- */
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .info-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--r);
+    padding: 18px; box-shadow: var(--shadow);
+  }
+  .info-card h3 { font-size: 1.02rem; display: flex; align-items: center; gap: 8px; }
+  .info-card h3 .ic { font-size: 1.1rem; }
+  .info-card ul { margin: 12px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; }
+  .info-card li { font-size: .88rem; color: var(--ink-soft); padding-left: 18px; position: relative; }
+  .info-card li::before { content: ""; position: absolute; left: 2px; top: .55em; width: 6px; height: 6px; border-radius: 2px; background: var(--teal); }
+  .info-card li b { color: var(--ink); font-weight: 650; }
+
+  /* checklist */
+  .checklist { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+  .checklist li { display: block; }
+  .checklist label {
+    display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-sm);
+    padding: 12px 15px; cursor: pointer; box-shadow: var(--shadow); transition: border-color .15s, background .15s;
+  }
+  .checklist label:hover { border-color: var(--teal); }
+  .checklist input { position: absolute; opacity: 0; width: 0; height: 0; }
+  .checklist .box {
+    width: 22px; height: 22px; border-radius: 7px; border: 2px solid var(--line);
+    display: grid; place-items: center; color: #fff; font-size: .8rem; flex: none; transition: .15s;
+  }
+  .checklist input:checked + .box { background: var(--teal); border-color: var(--teal); }
+  .checklist input:checked + .box::after { content: "✓"; }
+  .checklist input:focus-visible + .box { outline: 2px solid var(--teal); outline-offset: 2px; }
+  .checklist .txt { font-size: .92rem; }
+  .checklist input:checked ~ .txt { color: var(--ink-faint); text-decoration: line-through; }
+  .checklist .prio { font-size: .68rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--coral); background: color-mix(in srgb, var(--coral) 12%, transparent); border-radius: 999px; padding: 3px 9px; white-space: nowrap; }
+
+  /* budget */
+  .budget { display: flex; flex-direction: column; gap: 2px; }
+  .brow { display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: center; padding: 11px 4px; border-bottom: 1px solid var(--line); }
+  .brow:last-child { border-bottom: 0; }
+  .brow .lab { font-size: .92rem; }
+  .brow .lab small { display: block; color: var(--ink-faint); font-size: .76rem; }
+  .brow .val { font-family: var(--font-display); font-weight: 700; font-size: 1rem; text-align: right; white-space: nowrap; }
+  .budget-foot { font-size: .78rem; color: var(--ink-faint); margin-top: 12px; }
+
+  /* tips */
+  .tips { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .tip { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 14px 16px; box-shadow: var(--shadow); font-size: .88rem; color: var(--ink-soft); }
+  .tip b { color: var(--ink); font-family: var(--font-display); display: block; margin-bottom: 3px; font-size: .95rem; }
+
+  footer { padding: 30px 0 46px; border-top: 1px solid var(--line); margin-top: 20px; color: var(--ink-faint); font-size: .8rem; text-align: center; }
+
+  a { color: var(--teal); }
+  :focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; border-radius: 4px; }
+
+  /* animation */
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal { opacity: 0; transform: translateY(14px); animation: rise .6s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { to { opacity: 1; transform: none; } }
+    .leg .lab { animation: pop .5s ease-out .3s both; }
+    @keyframes pop { from { opacity: 0; transform: translate(-50%,-40%) scale(.9);} to {opacity:1;} }
+  }
+
+  @media (max-width: 720px) {
+    .cities { grid-template-columns: 1fr; }
+    .grid2, .tips { grid-template-columns: 1fr; }
+    .final-banner { grid-template-columns: 1fr; }
+    .final-banner .ball { font-size: 2.2rem; }
+    .route { grid-template-columns: 1fr; gap: 14px; }
+    .leg { height: 24px; width: 2px; justify-self: center; background: repeating-linear-gradient(180deg, var(--line) 0 6px, transparent 6px 12px); }
+    .route-dates { flex-direction: column; gap: 2px; align-items: center; }
+    .day { grid-template-columns: 68px 1fr; gap: 12px; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-eyebrow reveal">
+      <span class="dot"></span>
+      <span class="eyebrow">Road trip em família · Flórida & Geórgia</span>
+    </div>
+    <h1 class="title reveal" style="animation-delay:.05s">Nossas Férias<br>nos EUA <span class="yr tnum">2026</span></h1>
+    <p class="subtitle reveal" style="animation-delay:.1s">Dez dias entre Miami, Orlando e Atlanta — de carro, com casa alugada em cada cidade, compras, o novo parque da Universal e a <b style="color:var(--ink)">final da Copa do Mundo</b> no meio do caminho.</p>
+
+    <div class="travelers reveal" style="animation-delay:.15s">
+      <span class="chip-person"><b>Cleber</b></span>
+      <span class="chip-person"><b>Joelma</b></span>
+      <span class="chip-person"><b>Alice</b></span>
+      <span class="chip-person"><b>Heloísa</b></span>
+      <span class="chip-person"><b>Helena</b></span>
+    </div>
+
+    <div class="ribbon reveal" style="animation-delay:.2s">
+      <div class="route">
+        <div class="stop">
+          <span class="pin m">✈</span>
+          <span class="code">MIA</span>
+          <span class="city">Miami</span>
+        </div>
+        <div class="leg"><span class="lab tnum">~4 h · 370 km</span></div>
+        <div class="stop">
+          <span class="pin o">🎢</span>
+          <span class="code">ORL</span>
+          <span class="city">Orlando</span>
+        </div>
+        <div class="leg"><span class="lab">via Savannah 🌳</span></div>
+        <div class="stop">
+          <span class="pin a">✈</span>
+          <span class="code">ATL</span>
+          <span class="city">Atlanta</span>
+        </div>
+      </div>
+      <div class="route-dates tnum">
+        <span>Pouso 16/07 · 18:00</span>
+        <span>Decolagem 26/07 · 18:30</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- OVERVIEW -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">Visão geral</span>
+      <h2 class="sec-title">Três bases, dez noites</h2>
+    </div>
+    <div class="cities">
+      <div class="city-card" style="--c:var(--miami)">
+        <div class="nights tnum">4 <small>noites</small></div>
+        <h3>Miami</h3>
+        <div class="when tnum">16 – 19 jul</div>
+        <p>Praia, Wynwood e compras no Sawgrass — e a <b>final da Copa</b> no domingo 19.</p>
+      </div>
+      <div class="city-card" style="--c:var(--orlando)">
+        <div class="nights tnum">4 <small>noites</small></div>
+        <h3>Orlando</h3>
+        <div class="when tnum">20 – 23 jul</div>
+        <p>Epic Universe, os 2 parques clássicos da Universal, Cirque du Soleil e outlets.</p>
+      </div>
+      <div class="city-card" style="--c:var(--atlanta)">
+        <div class="nights tnum">2 <small>noites</small></div>
+        <h3>Atlanta</h3>
+        <div class="when tnum">24 – 25 jul</div>
+        <p>Aquário gigante, World of Coca-Cola e compras — com parada em Savannah na chegada.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL HIGHLIGHT -->
+  <section aria-label="Destaque: final da Copa">
+    <div class="final-banner reveal">
+      <div class="ball">⚽</div>
+      <div>
+        <div class="k">Domingo, 19/07 — <b>a Final da Copa do Mundo</b> em Miami</div>
+        <p>Vocês estarão na cidade-sede no auge do clima de Copa: a disputa de 3º lugar é no dia 18 no Hard Rock. Melhor lugar para assistir em família: <b>Grails, no Wynwood</b> (eleito o melhor bar de futebol dos EUA). Chegar ~13:30 para garantir mesa.</p>
+        <div class="meta">
+          <span class="tag-gold">Kickoff 15:00 · horário de Miami</span>
+          <span class="tag-gold">Reservar mesa antes</span>
+          <span class="tag-gold">Fan Fest oficial já fechada</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">Dia a dia</span>
+      <h2 class="sec-title">O roteiro, dia por dia</h2>
+    </div>
+    <div class="timeline">
+
+      <article class="day" style="--c:var(--miami)">
+        <div class="datecol"><span class="dow">Qui</span><span class="dnum tnum">16</span><span class="citytag">Miami</span></div>
+        <div><h3>Chegada a Miami</h3><div class="body">Pouso <strong>18:00</strong>, imigração e bagagem. Retirar a minivan (ou Uber e pegar o carro amanhã). Check-in na casa em <strong>Sunny Isles/Aventura</strong> ou Brickell. Jantar leve e descanso.</div></div>
+      </article>
+
+      <article class="day" style="--c:var(--miami)">
+        <div class="datecol"><span class="dow">Sex</span><span class="dnum tnum">17</span><span class="citytag">Miami</span></div>
+        <div><h3>Praia + Wynwood</h3><div class="body">Manhã em <strong>South Beach / Ocean Drive</strong>. À tarde, os murais do <strong>Wynwood Walls</strong>. <span class="note">☀️ Calor e chuva no fim da tarde — deixe o ar livre para a manhã.</span></div></div>
+      </article>
+
+      <article class="day" style="--c:var(--miami)">
+        <div class="datecol"><span class="dow">Sáb</span><span class="dnum tnum">18</span><span class="citytag">Miami</span></div>
+        <div><h3>Compras + clima de Copa</h3><div class="body">Dia no <strong>Sawgrass Mills</strong> (350+ lojas). À noite, sentir a festa da Copa pela cidade — a disputa de 3º lugar é hoje no Hard Rock.</div></div>
+      </article>
+
+      <article class="day is-final">
+        <div class="datecol"><span class="dow">Dom</span><span class="dnum tnum">19</span><span class="citytag">🏆 Final</span></div>
+        <div><h3>Final da Copa do Mundo</h3><div class="body">Manhã tranquila (piscina ou brunch em <strong>Little Havana</strong>). ~13:30 ir ao <strong>Grails, Wynwood</strong> garantir mesa. <strong>Kickoff 15:00</strong>. Torcer e comemorar.</div></div>
+      </article>
+
+      <article class="day" style="--c:var(--orlando)">
+        <div class="datecol"><span class="dow">Seg</span><span class="dnum tnum">20</span><span class="citytag">Orlando</span></div>
+        <div><h3>Miami → Orlando <span class="tnum" style="color:var(--ink-faint);font-weight:600">(~4 h)</span></h3><div class="body">Chegada no início da tarde. Check-in em <strong>casa com piscina</strong> (Kissimmee / Champions Gate). À noite, <strong>Disney Springs</strong> (grátis) — compras e jantar.</div></div>
+      </article>
+
+      <article class="day" style="--c:var(--orlando)">
+        <div class="datecol"><span class="dow">Ter</span><span class="dnum tnum">21</span><span class="citytag">Orlando</span></div>
+        <div><h3>Epic Universe <span style="font-weight:600;color:var(--ink-faint)">— dia inteiro</span></h3><div class="body">Chegar na abertura, com <strong>Express Pass</strong>. Cinco mundos, do Super Nintendo World ao Harry Potter. <span class="note">📏 Helena: medir altura — 3 coasters pedem 122 cm; use <b>Child Swap</b>. Dark Universe pode assustar.</span></div></div>
+      </article>
+
+      <article class="day" style="--c:var(--orlando)">
+        <div class="datecol"><span class="dow">Qua</span><span class="dnum tnum">22</span><span class="citytag">Orlando</span></div>
+        <div><h3>Universal Studios + Islands of Adventure <span style="font-weight:600;color:var(--ink-faint)">— dia inteiro</span></h3><div class="body">Os dois parques clássicos, revisitando os favoritos. Ingresso <strong>Park-to-Park</strong> para pular entre eles e andar no Expresso de Hogwarts (Diagon Alley ↔ Hogsmeade). <span class="note">🎟️ Um ingresso Universal multi-dias / 3 parques costuma sair melhor que dois de 1 dia.</span></div></div>
+      </article>
+
+      <article class="day" style="--c:var(--orlando)">
+        <div class="datecol"><span class="dow">Qui</span><span class="dnum tnum">23</span><span class="citytag">Orlando</span></div>
+        <div><h3>Outlets + Cirque du Soleil</h3><div class="body">Dia de <strong>Vineland / International Premium Outlets</strong>. À noite, <strong>"Drawn to Life"</strong> em Disney Springs (17:30 ou 20:00). Helena entra por US$ 25 (promo de verão).</div></div>
+      </article>
+
+      <article class="day" style="--c:var(--road)">
+        <div class="datecol"><span class="dow">Sex</span><span class="dnum tnum">24</span><span class="citytag">Estrada</span></div>
+        <div><h3>Orlando → Savannah → Atlanta</h3><div class="body">Sair <strong>~6h30</strong>. ~4 h até <strong>Savannah</strong>, ~3 h de parada, depois ~4 h até Atlanta (chegada ~18h–19h). Check-in em <strong>Midtown/Buckhead</strong>.</div>
+          <div class="stopbox">
+            <div class="stopbox-title">🌳 Parada em Savannah · ~3 h a pé</div>
+            <ol class="stopsteps">
+              <li>Estacionar perto do <strong>City Market / River Street</strong></li>
+              <li>Descer a <strong>River Street</strong> — ver os navios + lojas de doces 🍬</li>
+              <li><strong>Almoço</strong> sulista (The Lady &amp; Sons ou na orla)</li>
+              <li>Subir por Bull St. até a <strong>fonte do Forsyth Park</strong> 📸</li>
+              <li><strong>Leopold's Ice Cream</strong> na saída 🍦</li>
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article class="day" style="--c:var(--atlanta)">
+        <div class="datecol"><span class="dow">Sáb</span><span class="dnum tnum">25</span><span class="citytag">Atlanta</span></div>
+        <div><h3>Atlanta</h3><div class="body"><strong>Georgia Aquarium</strong> (o maior dos EUA) + <strong>World of Coca-Cola</strong> (lado a lado) + Centennial Park. Tarde de compras em <strong>Lenox / Phipps</strong>. <span class="note">🎟️ Ingressos com horário marcado — sábado lota.</span></div></div>
+      </article>
+
+      <article class="day" style="--c:var(--atlanta)">
+        <div class="datecol"><span class="dow">Dom</span><span class="dnum tnum">26</span><span class="citytag">Atlanta</span></div>
+        <div><h3>Volta para casa</h3><div class="body">Manhã leve e malas. <strong>Devolver o carro no ATL com 2–3 h de folga.</strong> Decolagem <strong>18:30</strong>.</div></div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- LOGISTICS -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">Logística</span>
+      <h2 class="sec-title">O que faz a viagem rodar</h2>
+    </div>
+    <div class="grid2">
+      <div class="info-card">
+        <h3><span class="ic">🚐</span> Carro (one-way MIA → ATL)</h3>
+        <ul>
+          <li><b>Minivan de 7 lugares</b> (Chrysler Pacifica) — melhor para 5 + bagagem + compras.</li>
+          <li>Existe <b>taxa de devolução em outra cidade</b> (~US$ 100–300). Confirmar na cotação.</li>
+          <li>Levar <b>CNH + PID</b> (Permissão Internacional) + passaporte + cartão de crédito no nome do condutor.</li>
+          <li><b>Booster para a Helena</b> é obrigatório na Geórgia — comprar barato num Walmart ao chegar.</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <h3><span class="ic">🏠</span> Hospedagem (casas/aptos)</h3>
+        <ul>
+          <li><b>Miami:</b> Sunny Isles/Aventura (praia + shopping) ou Brickell.</li>
+          <li><b>Orlando:</b> casa com <b>piscina privativa</b> em Kissimmee / Champions Gate.</li>
+          <li><b>Atlanta:</b> Midtown (central) ou Buckhead (compras).</li>
+          <li>Julho é altíssima temporada — <b>reservar com meses de antecedência.</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHECKLIST -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">Reservar já</span>
+      <h2 class="sec-title">Checklist de reservas</h2>
+      <span class="sec-note">na ordem de prioridade — tudo esgota e sobe de preço no verão</span>
+    </div>
+    <ul class="checklist" id="checklist">
+      <li><label><input type="checkbox"><span class="box"></span><span class="txt">Casas/aptos nas 3 cidades (a de piscina em Orlando primeiro)</span><span class="prio">1 · urgente</span></label></li>
+      <li><label><input type="checkbox"><span class="box"></span><span class="txt">Minivan one-way MIA → ATL</span><span class="prio">2</span></label></li>
+      <li><label><input type="checkbox"><span class="box"></span><span class="txt">Ingressos Universal — 3 parques Park-to-Park (Epic + Studios + IOA) + Express Pass</span><span class="prio">3</span></label></li>
+      <li><label><input type="checkbox"><span class="box"></span><span class="txt">Cirque du Soleil "Drawn to Life" (combo kids US$ 25)</span><span class="prio">4</span></label></li>
+      <li><label><input type="checkbox"><span class="box"></span><span class="txt">Mesa no Grails (Wynwood) para a final — 19/07</span><span class="prio">5</span></label></li>
+      <li><label><input type="checkbox"><span class="box"></span><span class="txt">Ingressos Georgia Aquarium + World of Coca-Cola (com horário)</span><span class="prio">6</span></label></li>
+      <li><label><input type="checkbox"><span class="box"></span><span class="txt">Conferir passaporte + visto B1/B2 dos 5 e tirar a PID</span><span class="prio">docs</span></label></li>
+    </ul>
+  </section>
+
+  <!-- BUDGET -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">Orçamento</span>
+      <h2 class="sec-title">Estimativa por categoria</h2>
+    </div>
+    <div class="info-card">
+      <div class="budget tnum">
+        <div class="brow"><div class="lab">Carro <small>minivan 10 dias + drop fee + seguro</small></div><div class="val">US$ 1.000 – 1.700</div></div>
+        <div class="brow"><div class="lab">Hospedagem <small>10 noites em casas/aptos</small></div><div class="val">US$ 2.100 – 4.000</div></div>
+        <div class="brow"><div class="lab">Parques &amp; atrações <small>Universal 3 parques (Epic + clássicos) + Cirque</small></div><div class="val">US$ 2.400 – 4.200</div></div>
+        <div class="brow"><div class="lab">Alimentação <small>5 pessoas · mercado + restaurantes</small></div><div class="val">US$ 1.500 – 2.500</div></div>
+        <div class="brow"><div class="lab">Combustível + pedágios</div><div class="val">US$ 300 – 450</div></div>
+        <div class="brow"><div class="lab">Compras</div><div class="val">a definir</div></div>
+      </div>
+      <p class="budget-foot">Ordem de grandeza. Não inclui os voos internacionais nem as compras. O Express Pass da Universal é opcional (+US$ 130–330 por pessoa/dia) e um ingresso multi-dias para os 3 parques costuma sair melhor que ingressos avulsos — já considerado na faixa alta.</p>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">Bom saber</span>
+      <h2 class="sec-title">Dicas &amp; alertas</h2>
+    </div>
+    <div class="tips">
+      <div class="tip"><b>Calor de verão</b>Manhãs ao ar livre; tempestades curtas surgem no fim da tarde na Flórida.</div>
+      <div class="tip"><b>Miami no fim de semana da final</b>Cidade cheia e cara (3º lugar + final) — reserve cedo e conte com trânsito.</div>
+      <div class="tip"><b>Dia de estrada (24/07)</b>Sair antes das 7h e evitar chegar em Atlanta no pico da tarde.</div>
+      <div class="tip"><b>Helena</b>Medir a altura antes; booster obrigatório na Geórgia; Dark Universe pode assustar.</div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  Roteiro montado em julho/2026 · sujeito a ajustes conforme as reservas · horários de watch party da final podem mudar — reconfirmar perto da data.
+</footer>
+
+<script>
+  // Persist checklist across reloads when storage is available; degrade gracefully.
+  (function () {
+    var KEY = "ferias2026-checklist";
+    var boxes = Array.prototype.slice.call(document.querySelectorAll("#checklist input[type=checkbox]"));
+    var store = null;
+    try { store = window.localStorage; var t = "__t"; store.setItem(t, "1"); store.removeItem(t); }
+    catch (e) { store = null; }
+
+    if (store) {
+      var saved;
+      try { saved = JSON.parse(store.getItem(KEY) || "[]"); } catch (e) { saved = []; }
+      boxes.forEach(function (b, i) { if (saved[i]) b.checked = true; });
+      boxes.forEach(function (b, i) {
+        b.addEventListener("change", function () {
+          var state = boxes.map(function (x) { return x.checked; });
+          try { store.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+        });
+      });
+    }
+  })();
+</script>
+</body>
+</html>
