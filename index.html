@@ -236,6 +236,10 @@
   }
   .stopsteps li strong { color: var(--ink); font-weight: 650; }
 
+  .meals { display: flex; flex-direction: column; gap: 4px; margin-top: 10px; padding-top: 9px; border-top: 1px dashed var(--line); }
+  .meal { font-size: .82rem; color: var(--ink-soft); line-height: 1.4; }
+  .meal b { color: var(--ink); font-family: var(--font-display); font-size: .77rem; font-weight: 700; margin-right: 5px; }
+
   /* ---------- INFO CARDS GRID ---------- */
   .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .info-card {
@@ -422,42 +426,58 @@
 
       <article class="day" style="--c:var(--miami)">
         <div class="datecol"><span class="dow">Qui</span><span class="dnum tnum">16</span><span class="citytag">Miami</span></div>
-        <div><h3>Chegada a Miami</h3><div class="body">Pouso <strong>18:00</strong>, imigração e bagagem. Retirar a minivan (ou Uber e pegar o carro amanhã). Check-in na casa em <strong>Sunny Isles/Aventura</strong> ou Brickell. Jantar leve e descanso.</div></div>
+        <div><h3>Chegada a Miami</h3><div class="body">Pouso <strong>18:00</strong>, imigração e bagagem. Retirar a minivan (ou Uber e pegar o carro amanhã). Check-in na casa em <strong>Sunny Isles/Aventura</strong> ou Brickell. Jantar leve e descanso.</div>
+          <div class="meals"><span class="meal"><b>🌙 Jantar:</b>Cheesecake Factory / Grand Lux (Aventura Mall)</span></div>
+        </div>
       </article>
 
       <article class="day" style="--c:var(--miami)">
         <div class="datecol"><span class="dow">Sex</span><span class="dnum tnum">17</span><span class="citytag">Miami</span></div>
-        <div><h3>Praia + Wynwood</h3><div class="body">Manhã em <strong>South Beach / Ocean Drive</strong>. À tarde, os murais do <strong>Wynwood Walls</strong>. <span class="note">☀️ Calor e chuva no fim da tarde — deixe o ar livre para a manhã.</span></div></div>
+        <div><h3>Praia + Wynwood</h3><div class="body">Manhã em <strong>South Beach / Ocean Drive</strong>. À tarde, os murais do <strong>Wynwood Walls</strong>. <span class="note">☀️ Calor e chuva no fim da tarde — deixe o ar livre para a manhã.</span></div>
+          <div class="meals"><span class="meal"><b>🍴 Almoço:</b>Big Pink ou News Café (South Beach)</span><span class="meal"><b>🌙 Jantar:</b>Coyo Taco ou 1-800-Lucky (Wynwood)</span></div>
+        </div>
       </article>
 
       <article class="day" style="--c:var(--miami)">
         <div class="datecol"><span class="dow">Sáb</span><span class="dnum tnum">18</span><span class="citytag">Miami</span></div>
-        <div><h3>Compras + clima de Copa</h3><div class="body">Dia no <strong>Sawgrass Mills</strong> (350+ lojas). À noite, sentir a festa da Copa pela cidade — a disputa de 3º lugar é hoje no Hard Rock.</div></div>
+        <div><h3>Compras + clima de Copa</h3><div class="body">Dia no <strong>Sawgrass Mills</strong> (350+ lojas). À noite, sentir a festa da Copa pela cidade — a disputa de 3º lugar é hoje no Hard Rock.</div>
+          <div class="meals"><span class="meal"><b>🍴 Almoço:</b>Rainforest Cafe (Sawgrass Mills)</span><span class="meal"><b>🌙 Jantar:</b>Bahama Breeze</span></div>
+        </div>
       </article>
 
       <article class="day is-final">
         <div class="datecol"><span class="dow">Dom</span><span class="dnum tnum">19</span><span class="citytag">🏆 Final</span></div>
-        <div><h3>Final da Copa do Mundo</h3><div class="body">Manhã tranquila (piscina ou brunch em <strong>Little Havana</strong>). ~13:30 ir ao <strong>Grails, Wynwood</strong> garantir mesa. <strong>Kickoff 15:00</strong>. Torcer e comemorar.</div></div>
+        <div><h3>Final da Copa do Mundo</h3><div class="body">Manhã tranquila (piscina ou brunch em <strong>Little Havana</strong>). ~13:30 ir ao <strong>Grails, Wynwood</strong> garantir mesa. <strong>Kickoff 15:00</strong>. Torcer e comemorar.</div>
+          <div class="meals"><span class="meal"><b>🍴 Almoço:</b>No Grails, durante o jogo (brunch: Versailles)</span><span class="meal"><b>🌙 Jantar:</b>Garcia's Seafood ou Kush (Wynwood)</span></div>
+        </div>
       </article>
 
       <article class="day" style="--c:var(--orlando)">
         <div class="datecol"><span class="dow">Seg</span><span class="dnum tnum">20</span><span class="citytag">Orlando</span></div>
-        <div><h3>Miami → Orlando <span class="tnum" style="color:var(--ink-faint);font-weight:600">(~4 h)</span></h3><div class="body">Chegada no início da tarde. Check-in em <strong>casa com piscina</strong> (Kissimmee / Champions Gate). À noite, <strong>Disney Springs</strong> (grátis) — compras e jantar.</div></div>
+        <div><h3>Miami → Orlando <span class="tnum" style="color:var(--ink-faint);font-weight:600">(~4 h)</span></h3><div class="body">Chegada no início da tarde. Check-in em <strong>casa com piscina</strong> (Kissimmee / Champions Gate). À noite, <strong>Disney Springs</strong> (grátis) — compras e jantar.</div>
+          <div class="meals"><span class="meal"><b>🍴 Almoço:</b>Parada na estrada (Chick-fil-A / Culver's)</span><span class="meal"><b>🌙 Jantar:</b>Homecomin' ou The Boathouse (Disney Springs)</span></div>
+        </div>
       </article>
 
       <article class="day" style="--c:var(--orlando)">
         <div class="datecol"><span class="dow">Ter</span><span class="dnum tnum">21</span><span class="citytag">Orlando</span></div>
-        <div><h3>Epic Universe <span style="font-weight:600;color:var(--ink-faint)">— dia inteiro</span></h3><div class="body">Chegar na abertura, com <strong>Express Pass</strong>. Cinco mundos, do Super Nintendo World ao Harry Potter. <span class="note">📏 Helena: medir altura — 3 coasters pedem 122 cm; use <b>Child Swap</b>. Dark Universe pode assustar.</span></div></div>
+        <div><h3>Epic Universe <span style="font-weight:600;color:var(--ink-faint)">— dia inteiro</span></h3><div class="body">Chegar na abertura, com <strong>Express Pass</strong>. Cinco mundos, do Super Nintendo World ao Harry Potter. <span class="note">📏 Helena: medir altura — 3 coasters pedem 122 cm; use <b>Child Swap</b>. Dark Universe pode assustar.</span></div>
+          <div class="meals"><span class="meal"><b>🍴 Almoço:</b>Toadstool Cafe ou Burning Blade (no parque)</span><span class="meal"><b>🌙 Jantar:</b>Toothsome ou Vivo (CityWalk)</span></div>
+        </div>
       </article>
 
       <article class="day" style="--c:var(--orlando)">
         <div class="datecol"><span class="dow">Qua</span><span class="dnum tnum">22</span><span class="citytag">Orlando</span></div>
-        <div><h3>Universal Studios + Islands of Adventure <span style="font-weight:600;color:var(--ink-faint)">— dia inteiro</span></h3><div class="body">Os dois parques clássicos, revisitando os favoritos. Ingresso <strong>Park-to-Park</strong> para pular entre eles e andar no Expresso de Hogwarts (Diagon Alley ↔ Hogsmeade). <span class="note">🎟️ Um ingresso Universal multi-dias / 3 parques costuma sair melhor que dois de 1 dia.</span></div></div>
+        <div><h3>Universal Studios + Islands of Adventure <span style="font-weight:600;color:var(--ink-faint)">— dia inteiro</span></h3><div class="body">Os dois parques clássicos, revisitando os favoritos. Ingresso <strong>Park-to-Park</strong> para pular entre eles e andar no Expresso de Hogwarts (Diagon Alley ↔ Hogsmeade). <span class="note">🎟️ Um ingresso Universal multi-dias / 3 parques costuma sair melhor que dois de 1 dia.</span></div>
+          <div class="meals"><span class="meal"><b>🍴 Almoço:</b>Three Broomsticks / Leaky Cauldron (Harry Potter)</span><span class="meal"><b>🌙 Jantar:</b>Bigfire ou NBC Sports Grill (CityWalk)</span></div>
+        </div>
       </article>
 
       <article class="day" style="--c:var(--orlando)">
         <div class="datecol"><span class="dow">Qui</span><span class="dnum tnum">23</span><span class="citytag">Orlando</span></div>
-        <div><h3>Outlets + Cirque du Soleil</h3><div class="body">Dia de <strong>Vineland / International Premium Outlets</strong>. À noite, <strong>"Drawn to Life"</strong> em Disney Springs (17:30 ou 20:00). Helena entra por US$ 25 (promo de verão).</div></div>
+        <div><h3>Outlets + Cirque du Soleil</h3><div class="body">Dia de <strong>Vineland / International Premium Outlets</strong>. À noite, <strong>"Drawn to Life"</strong> em Disney Springs (17:30 ou 20:00). Helena entra por US$ 25 (promo de verão).</div>
+          <div class="meals"><span class="meal"><b>🍴 Almoço:</b>Café Tu Tu Tango ou Cheesecake (Millenia)</span><span class="meal"><b>🌙 Jantar:</b>Homecomin' / Morimoto (Disney Springs)</span></div>
+        </div>
       </article>
 
       <article class="day" style="--c:var(--road)">
@@ -473,17 +493,23 @@
               <li><strong>Leopold's Ice Cream</strong> na saída 🍦</li>
             </ol>
           </div>
+        
+          <div class="meals"><span class="meal"><b>🍴 Almoço:</b>The Lady &amp; Sons + Leopold's (Savannah)</span><span class="meal"><b>🌙 Jantar:</b>Ponce City Market ou The Varsity (Atlanta)</span></div>
         </div>
       </article>
 
       <article class="day" style="--c:var(--atlanta)">
         <div class="datecol"><span class="dow">Sáb</span><span class="dnum tnum">25</span><span class="citytag">Atlanta</span></div>
-        <div><h3>Atlanta</h3><div class="body"><strong>Georgia Aquarium</strong> (o maior dos EUA) + <strong>World of Coca-Cola</strong> (lado a lado) + Centennial Park. Tarde de compras em <strong>Lenox / Phipps</strong>. <span class="note">🎟️ Ingressos com horário marcado — sábado lota.</span></div></div>
+        <div><h3>Atlanta</h3><div class="body"><strong>Georgia Aquarium</strong> (o maior dos EUA) + <strong>World of Coca-Cola</strong> (lado a lado) + Centennial Park. Tarde de compras em <strong>Lenox / Phipps</strong>. <span class="note">🎟️ Ingressos com horário marcado — sábado lota.</span></div>
+          <div class="meals"><span class="meal"><b>🍴 Almoço:</b>Sweet Auburn Market ou The Varsity</span><span class="meal"><b>🌙 Jantar:</b>Mary Mac's ou Fogo de Chão</span></div>
+        </div>
       </article>
 
       <article class="day" style="--c:var(--atlanta)">
         <div class="datecol"><span class="dow">Dom</span><span class="dnum tnum">26</span><span class="citytag">Atlanta</span></div>
-        <div><h3>Volta para casa</h3><div class="body">Manhã leve e malas. <strong>Devolver o carro no ATL com 2–3 h de folga.</strong> Decolagem <strong>18:30</strong>.</div></div>
+        <div><h3>Volta para casa</h3><div class="body">Manhã leve e malas. <strong>Devolver o carro no ATL com 2–3 h de folga.</strong> Decolagem <strong>18:30</strong>.</div>
+          <div class="meals"><span class="meal"><b>🍴 Almoço:</b>Busy Bee ou Paschal's (a caminho do ATL)</span></div>
+        </div>
       </article>
 
     </div>
